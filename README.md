@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**chizimihe/chizimihe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Agugo Chizimihe 👋
 
-Here are some ideas to get you started:
+## About Me
+I am an Economics graduate with a passion for data analysis, financial markets, and machine learning. I enjoy transforming data into actionable insights and continuously improving my analytical and programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- SQL
+- Microsoft Excel
+- Power BI
+- Data Analysis
+- Statistics
+- Financial Market Analysis
+
+## Currently Learning
+- Machine Learning
+- Quantitative Finance
+- Advanced Python for Data Analysis
+
+## Current Goal
+To build real-world data analysis and quantitative finance projects while growing my expertise in AI and financial analytics.
+
+## Connect with Me
+- LinkedIn: www.linkedin.com/in/modestus-chizimihe-agugo-149b27236
+
