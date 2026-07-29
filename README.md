@@ -14,9 +14,8 @@ I am an Economics graduate with a passion for data analysis, financial markets, 
 - Financial Market Analysis
 
 ## Currently Learning
-- Machine Learning
-- Quantitative Finance
-- Advanced Python for Data Analysis
+- Deep Learning Fundamentals Lab
+  
 
 ## Current Goal
 To build real-world data analysis and quantitative finance projects while growing my expertise in AI and financial analytics.
